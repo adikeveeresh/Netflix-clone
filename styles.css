@@ -1,0 +1,220 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    box-sizing: content-box;
+    
+}
+.logo img{
+    width: 100px;
+    height: 90px;
+    position: absolute;
+    display: inline;
+}
+
+
+.btns{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+    position: relative;
+    top: 30px;
+    gap: 20px;
+    
+    
+}
+.btns select{
+    width: 100px;
+    height: 30px;
+    background-color: grey;
+    color: rgb(255, 255, 255) ;
+    font-size: 1rem;
+    border-radius: 3px;
+    font-weight: 500;
+    border: none;
+    outline: none;
+
+}
+.btns button{
+    width: 100px;
+    height: 30px; 
+    background-color: rgb(207, 15, 15);
+    color: white;
+    font-size: 1rem;
+    border-radius: 3px;
+    border: none;
+    outline: none;
+}
+.btns button:hover{
+    background-color:brown;
+}
+.content{
+    display: flex;
+    flex-direction: row;
+    margin-top: 150px;
+    text-align: center;
+    justify-content: center;
+    color: white;
+    
+    
+}
+.content1{
+    font-size: 1.5rem;
+}
+#p1 {
+    padding-top: 60px;
+    padding-bottom: 10px;
+}
+.mail{
+    display: flex;
+    flex-direction: row;
+    margin-top: 100px;
+    justify-content: center;
+    gap: 30px;
+   
+}
+#email{
+    width: 300px;
+    height: 35px;
+    font-size: 1rem;
+    background-color: transparent;
+    border: 1px solid white;
+}
+.mail button{
+    height: 35px;
+    width: 150px;
+    font-size: 1rem;
+    background-color: rgb(207, 15, 15);
+    color: white;
+    overflow: hidden;
+
+}
+.mail button:hover{
+    background-color:brown;
+}
+.main{
+    background:  linear-gradient(rgba(0, 0, 0, 0.353),rgba(0, 0, 0, 0.566)), url("./assets/images/bg.jpg");
+    padding-bottom: 50px;
+    
+    
+    
+}
+.second{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 50px;
+    flex-wrap: wrap;
+}
+.tv {
+    display: flex;
+    flex-direction: row;
+    
+    
+}
+.tv img{
+    width:400px;
+    position: absolute;
+    
+}
+.tv video{
+    width:350px;
+    height: 300px;
+}
+.tvcontent{
+    margin: auto;
+    text-align: center;
+    
+    color: white;
+}
+body{
+    background-color: black;
+}
+.tvcontent h1{
+    padding-bottom: 20px;
+    font-size: 2rem;
+}
+.tvcontent p{
+    font-size: 1rem;
+}
+.line1{
+    border: 3px solid rgb(170, 167, 167);
+}
+.mobile img{
+    width: 400px;
+    height: 300px;
+    
+}
+.ques {
+    color:white ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 70px;
+    padding-bottom: 40px;
+    
+}
+.que1{
+    border: 5px solid black;
+    width: clamp(310px,90vw,800px);
+    height: 50px;
+    background-color: gray;
+    padding-top: 10px;
+    text-align: center;
+
+
+}
+.questions{
+    text-align: center;
+    margin-top: 80px;
+    font-size: 1rem;
+    
+}
+.ques h2{
+    font-size: 2rem;
+    text-align: center;
+}
+.end{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-top: 40px;
+}
+.links{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    
+    
+}
+.links a{
+    color: white;
+    text-decoration: none;
+    padding-top: 20px ;
+    font-size: 0.8rem;
+}
+.p1{
+    padding-top: 20px;
+    margin-top: 10px;
+    padding-bottom: 20px;
+    font-size: 1rem;
+    
+}
+.p2{
+   font-size: 1.2rem; 
+}
+::selection{
+    color: red;
+    background-color: white;
+}
+@media (min-width:300px) and (max-width:600px){
+    .tv{
+        margin-left: 10px;
+    }
+    #email{
+    width: 200px;
+    
+}
+
+}
